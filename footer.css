@@ -1,0 +1,38 @@
+.site-page {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    padding-bottom: 0;
+}
+
+.site-footer {
+    clear: both;
+    margin-top: auto;
+    padding-top: 3.2rem;
+    text-align: center;
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
+.site-footer p {
+    margin: 0;
+    border-top: 1px solid #c8dde3;
+    padding: 1.3rem 1rem 3rem;
+}
+
+.site-footer p span {
+    margin: 0 0.25em;
+}
+
+.site-footer a,
+.site-footer a:visited {
+    color: #0088a9;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.site-footer a:hover,
+.site-footer a:focus-visible {
+    color: #29627e;
+    text-decoration: underline;
+}

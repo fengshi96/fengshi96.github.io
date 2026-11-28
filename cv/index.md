@@ -46,3 +46,8 @@ Teaching
 Service and leadership
 ======
 * Currently signed in to 43 different slack teams
+
+<link rel="stylesheet" href="../footer.css">
+<footer class="site-footer">
+	<p>© 2026 Shi Feng <span aria-hidden="true">·</span> <a href="mailto:shi.feng@tum.de">shi.feng@tum.de</a> <span aria-hidden="true">·</span> <a href="https://github.com/fengshi96">GitHub</a></p>
+</footer>
